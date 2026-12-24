@@ -1,5 +1,5 @@
 {% set name = "metatrain" %}
-{% set version = "2026.4.1" %}
+{% set version = "2026.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/metatrain-{{ version }}.tar.gz
-  sha256: 76f5d772d32042cffa4b1c145d4654f799fa0a3334da91eef47ae77fdeae51ca
+  sha256: dd1b209ab44d2f1e841b351340d9228c57f56bb94768aa56313bf3d284dbd399
 
 build:
   entry_points:
